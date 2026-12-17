@@ -1,0 +1,14 @@
+{
+  "name": "gambiarra-dns-fast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DNS fast resolver plugin: IPv4-first, cache, 1s hard timeout, parallel fallback resolvers, global lookup+undici patch.",
+  "exports": {
+    ".": "./index.ts",
+    "./core": "./core.mjs"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
